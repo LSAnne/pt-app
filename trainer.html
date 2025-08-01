@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Andre Georgiou Personal Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+        <a href="index.html">Dashboard</a>
+        <a href="workouts.html">Workouts</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQs</a>
+        <a href="socials.html">Socials</a>
+        <a href="contact.html">Contact</a>
+        <a href="client-upload.html"> Client Upload</a>
+  </nav>
+</header>
+<main>
+  <h2>Assign Workout</h2>
+  <form action="https://formspree.io/f/xwkgyqka" method="POST">
+    <label for="clientId">Client ID:</label>
+    <input type="number" name="clientId" required>
+    <label for="workout">Workout Name:</label>
+    <input type="text" name="workout" required>
+    <label for="sets">Sets:</label>
+    <input type="number" name="sets" required>
+    <label for="reps">Reps:</label>
+    <input type="number" name="reps" required>
+    <label for="date">Date:</label>
+    <input type="date" name="date" required>
+    <button type="submit">Submit Workout</button>
+  </form>
+</main>
+<footer><p>&copy; 2025 Personal Trainer App</p></footer>
+</body>
+</html>

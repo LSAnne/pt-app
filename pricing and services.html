@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing & Services</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .pricing-container {
+      max-width: 1000px;
+      margin: 2em auto;
+      padding: 2em;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .pricing-container h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 1em;
+    }
+
+    .service {
+      border-bottom: 1px solid #ddd;
+      padding: 1em 0;
+    }
+
+    .service:last-child {
+      border-bottom: none;
+    }
+
+    .service h3 {
+      margin: 0;
+      font-size: 1.3em;
+    }
+
+    .service p {
+      margin: 0.5em 0;
+      color: #555;
+    }
+
+    .price-tag {
+      font-weight: bold;
+      color: #000;
+    }
+
+    @media (max-width: 768px) {
+      .pricing-container {
+        padding: 1.2em;
+        margin: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Personal Trainer App</h1>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="#">Workouts</a>
+        <ul>
+          <li><a href="workouts.html">Tutorials</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Client</a>
+        <ul>
+          <li><a href="client-upload.html">Upload</a></li>
+          <li><a href="client-history.html">Progress History</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">About</a>
+        <ul>
+          <li><a href="about.html">Coach Bio</a></li>
+          <li><a href="socials.html">Social Media</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Support</a>
+        <ul>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Nutrition</a>
+        <ul>
+          <li><a href="nutrition.html">Tips</a></li>
+          <li><a href="macro.html">Macro Calculator</a></li>
+        </ul>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="pricing-container">
+    <h2>Services & Pricing</h2>
+
+    <div class="service">
+      <h3>Online Coaching – <span class="price-tag">£99/month</span></h3>
+      <p>Everything you need to succeed — bespoke training plan, nutrition guidance, accountability, and weekly check-ins. Fully remote, completely results-focused.</p>
+    </div>
+
+    <div class="service">
+      <h3>One-to-One Personal Training – <span class="price-tag">£45/session</span></h3>
+      <p>Train with me in person. Technique coaching, real-time feedback, and targeted progression.</p>
+    </div>
+
+    <div class="service">
+      <h3>Block Bookings – <span class="price-tag">£400 for 10 sessions</span></h3>
+      <p>Save more and stay committed with a discounted block. Perfect for consistent in-person coaching.</p>
+    </div>
+
+    <div class="service">
+      <h3>Fast Track: 12-Week Transformation – <span class="price-tag">£299 upfront</span></h3>
+      <p>An intensive programme designed to fast-track your results. Tailored training and meal plan, weekly progress reviews, and mindset coaching.</p>
+    </div>
+
+    <div class="service">
+      <h3>Nutrition Only Coaching – <span class="price-tag">£59/month</span></h3>
+      <p>Macronutrient breakdowns, habit tracking, and meal structure tailored to your goals. Ideal if training solo but want results-driven nutrition support.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 Personal Trainer App</p>
+</footer>
+
+</body>
+</html>
